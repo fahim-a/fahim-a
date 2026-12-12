@@ -1,0 +1,75 @@
+name: Update Latest Posts
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Update README with latest posts from fahim.ca RSS
+        run: |
+          python3 - <<'EOF'
+          import re
+          import urllib.request
+          import xml.etree.ElementTree as ET
+          from email.utils import parsedate_to_datetime
+
+          with urllib.request.urlopen("https://fahim.ca/rss.xml", timeout=20) as resp:
+              xml_data = resp.read()
+
+          root = ET.fromstring(xml_data)
+          items = root.findall("./channel/item")[:5]
+          lines = []
+          for item in items:
+              title = (item.findtext("title") or "").strip()
+              link = (item.findtext("link") or "").strip()
+              pub = (item.findtext("pubDate") or "").strip()
+              date_str = ""
+              if pub:
+                  try:
+                      dt = parsedate_to_datetime(pub)
+                      date_str = f" *({dt.strftime('%b %d, %Y')})*"
+                  except Exception:
+                      pass
+              if title and link:
+                  lines.append(f"- [{title}]({link}){date_str}")
+
+          replacement = "<!-- BLOG-POST-LIST:START -->\n" + "\n".join(lines) + "\n<!-- BLOG-POST-LIST:END -->"
+          with open("README.md", "r", encoding="utf-8") as f:
+              readme = f.read()
+
+          updated = re.sub(
+              r"<!-- BLOG-POST-LIST:START -->.*?<!-- BLOG-POST-LIST:END -->",
+              replacement,
+              readme,
+              flags=re.DOTALL,
+          )
+
+          if updated != readme:
+              with open("README.md", "w", encoding="utf-8") as f:
+                  f.write(updated)
+              print("Updated README.md with", len(lines), "posts.")
+          else:
+              print("README.md already up to date.")
+          EOF
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet README.md; then
+            git add README.md
+            git commit -m "Update latest blog posts from fahim.ca"
+            git push
+          else
+            echo "No changes to commit."
+          fi
