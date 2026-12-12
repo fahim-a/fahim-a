@@ -1,6 +1,17 @@
+![Fahim Abdun-Nur](assets/banner.png)
+
 ### Hi, I'm Fahim 👋
 
 I'm a software engineer based in Ottawa, Canada. I write about backend engineering, Linux self-hosting, UniFi networking, and photography at **[fahim.ca](https://fahim.ca)**.
+
+#### Latest Posts from [fahim.ca](https://fahim.ca)
+<!-- BLOG-POST-LIST:START -->
+- [Chasing 40% Packet Loss on UniFi: SFP+ Flapping, RSTP Storms, and a 2.5G Workaround](https://fahim.ca/unifi-sfp-flapping-rstp-topology-change-debugging) *(Dec 10, 2026)*
+- [Upgrading From 100A to 200A Service with Hydro Ottawa](https://fahim.ca/hydro-ottawa-100a-to-200a-service-upgrade) *(Dec 09, 2026)*
+- [Repairing a Sheared Flat Ethernet Cable (30/32 AWG)](https://fahim.ca/flat-ethernet-cable-repair-30-32-awg) *(Dec 06, 2026)*
+- [Upgrading UniFi Drive (UNAS Pro) & Unraid from NFSv3 to NFSv4.1](https://fahim.ca/unifi-drive-nfsv41-unraid-unassigned-devices) *(Dec 05, 2026)*
+- [Replying as a custom domain from Gmail with Cloudflare Email Routing](https://fahim.ca/custom-domain-email-cloudflare-routing-gmail-send-as) *(Dec 05, 2026)*
+<!-- BLOG-POST-LIST:END -->
 
 #### Selected Public Projects
 - **[react-family-tree](https://github.com/fahim-a/react-family-tree)** — Interactive React family tree visualization and genealogy editor component library (TypeScript / npm).
