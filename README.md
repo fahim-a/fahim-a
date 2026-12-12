@@ -1,4 +1,4 @@
-![Fahim Abdun-Nur](assets/banner.png)
+![Fahim Abdun-Nur](assets/banner.jpg)
 
 ### Hi, I'm Fahim 👋
 
