@@ -6,11 +6,11 @@ I'm a software engineer based in Ottawa, Canada. I write about backend engineeri
 
 #### Latest Posts from [fahim.ca](https://fahim.ca)
 <!-- BLOG-POST-LIST:START -->
+- [Wiring local Qwen 3.8 (27B) on Ollama into Google Antigravity via MCP](https://fahim.ca/wiring-local-qwen-ollama-into-google-antigravity-mcp) *(Dec 28, 2026)*
+- [How to lock and unlock your credit file in Ontario (Equifax & TransUnion)](https://fahim.ca/how-to-lock-and-unlock-your-credit-file-in-ontario) *(Dec 28, 2026)*
 - [Moving domain registration from Grape.ca to Cloudflare](https://fahim.ca/moving-fahim-ca-from-grape-ca-to-cloudflare) *(Dec 27, 2026)*
 - [Building mushaf.ca: A Fast, Offline-First Reader on a Static Stack](https://fahim.ca/building-mushaf-ca-static-offline-reader) *(Dec 26, 2026)*
 - [Fixing Googlebot NXDOMAIN Errors and Auditing My Cloudflare Zone Settings](https://fahim.ca/cloudflare-zone-audit-retired-subdomain-redirects-tls-hardening) *(Dec 19, 2026)*
-- [Chasing 40% Packet Loss on UniFi: SFP+ Flapping, RSTP Storms, and a 2.5G Workaround](https://fahim.ca/unifi-sfp-flapping-rstp-topology-change-debugging) *(Dec 10, 2026)*
-- [Upgrading From 100A to 200A Service with Hydro Ottawa](https://fahim.ca/hydro-ottawa-100a-to-200a-service-upgrade) *(Dec 09, 2026)*
 <!-- BLOG-POST-LIST:END -->
 
 #### Selected Public Projects
